@@ -1,0 +1,13 @@
+/* src/styles.css */
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f8;
+}
+* {
+  box-sizing: border-box;
+}
+
+/* angular:styles/global:styles */
+/*# sourceMappingURL=styles.css.map */

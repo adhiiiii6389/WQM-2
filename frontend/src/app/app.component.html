@@ -1,0 +1,27 @@
+<main class="container">
+  <h1>Todo List</h1>
+
+  <section class="add-row">
+    <input
+      type="text"
+      placeholder="Enter todo"
+      [(ngModel)]="newTitle"
+      (keyup.enter)="addTodo()"
+    />
+    <button type="button" (click)="addTodo()">Add</button>
+  </section>
+
+  <ul>
+    <li *ngFor="let todo of todos">
+      <label>
+        <input
+          type="checkbox"
+          [checked]="todo.completed"
+          (change)="toggleTodo(todo)"
+        />
+        <span [class.done]="todo.completed">{{ todo.title }}</span>
+      </label>
+      <button type="button" (click)="removeTodo(todo)">Delete</button>
+    </li>
+  </ul>
+</main>
